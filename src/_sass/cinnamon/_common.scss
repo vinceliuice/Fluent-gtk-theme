@@ -2172,3 +2172,234 @@ StScrollBar {
   background-color: rgba(0,0,0,0);
   border-radius: 0px;
 }
+
+//
+// Appmenu (Cinnamon 6.4+)
+// The stock menu applet (menu@cinnamon.org) shipped with Cinnamon 6.4+ uses
+// its own "appmenu-*" style classes instead of the legacy "menu-*" ones
+// handled above. The popup card is still built from .popup-menu-content, so
+// its padding has to be zeroed for the dark .appmenu-sidebar to sit flush
+// against the top, left and bottom edge of the menu. Its outer (left) corner
+// radius matches the $menu-radius of the card, the inner (right) corners stay
+// square so the right border acts as a clean separator.
+//
+
+#appmenu-search-entry {
+  @extend %entry;
+  font-weight: normal;
+  caret-color: $text;
+}
+
+.appmenu-search-entry-icon {
+  icon-size: 1em;
+}
+
+.appmenu-background .popup-menu-content {
+  padding: 0;
+}
+
+.appmenu-main-box {
+  spacing: 0;
+}
+
+.appmenu-sidebar {
+  padding: $space-size * 2 0;
+  border: none;
+  border-right-width: 1px;
+  border-color: rgba($text, 0.12);
+  border-radius: $menu-radius 0 0 $menu-radius;
+  background-color: $base-alt;
+}
+
+.appmenu-sidebar .appmenu-system-button {
+  padding: $space-size * 1.5;
+  border: 1px solid rgba($text, 0.12);
+  border-radius: $circular-radius;
+  color: $text;
+  background-color: rgba($text, 0.1);
+}
+
+.appmenu-sidebar .appmenu-system-button:hover,
+.appmenu-sidebar .appmenu-system-button-lock:hover,
+.appmenu-sidebar .appmenu-system-button-logout:hover {
+  background-color: rgba($text, 0.16);
+}
+
+.appmenu-sidebar .appmenu-system-button-shutdown,
+.appmenu-sidebar .appmenu-system-button-shutdown:hover {
+  background-color: #c01c28;
+  border-color: #c01c28;
+  color: white;
+}
+
+.appmenu-system-button {
+  padding: $space-size * 1.5;
+  border: 1px solid rgba($text, 0.12);
+  border-radius: $circular-radius;
+}
+
+.appmenu-system-button:hover,
+.appmenu-system-button-lock:hover,
+.appmenu-system-button-logout:hover {
+  background-color: rgba($text, 0.16);
+}
+
+.appmenu-system-button-shutdown,
+.appmenu-system-button-shutdown:hover {
+  background-color: #c01c28;
+  border-color: #c01c28;
+  color: white;
+}
+
+.appmenu-sidebar-user-box {
+  padding: $space-size * 2 $space-size * 2 $space-size * 1.5;
+}
+
+.appmenu-sidebar-user-box .user-icon.user-avatar {
+  border-radius: $circular-radius;
+  border: none;
+  background-color: rgba($text, 0.04);
+}
+
+.appmenu-sidebar-scrollbox {
+  padding: $space-size 0;
+}
+
+.appmenu-places-box,
+.appmenu-favs-box {
+  spacing: $space-size / 2;
+}
+
+.appmenu-sidebar-button {
+  padding: $space-size $space-size * 1.5;
+  margin: 0 $space-size * 1.5;
+  spacing: $space-size * 1.5;
+  border: none;
+  border-radius: $corner-radius;
+  color: $text-secondary;
+  background-color: transparent;
+}
+
+// Places icons (Home, Documents, Downloads, ...) resolve as symbolic icons
+// which muffin tints with the icon's style color; without an explicit color
+// and without -st-icon-style they render with their cached default colors
+// and are barely visible on the dark sidebar.
+.appmenu-sidebar-button StIcon {
+  color: $text;
+  -st-icon-style: symbolic;
+}
+
+// Favorites keep their colorful full-color app icons
+.appmenu-favs-box StIcon {
+  -st-icon-style: regular;
+}
+
+.appmenu-sidebar-button:hover {
+  color: $text;
+  background-color: rgba($text, 0.12);
+}
+
+.appmenu-sidebar-button:active {
+  color: $text;
+  background-color: $track;
+}
+
+.appmenu-sidebar-button-selected {
+  color: $text;
+  background-color: rgba($text, 0.12);
+  border-radius: $corner-radius;
+}
+
+.appmenu-system-box {
+  padding: $space-size * 1.5 $space-size * 2 0;
+  spacing: $space-size * 2;
+}
+
+.appmenu-right-box {
+  padding: $space-size * 2;
+  spacing: $space-size;
+}
+
+.appmenu-search-box {
+  spacing: $space-size;
+}
+
+.appmenu-categories-applications-box {
+  spacing: $space-size * 2;
+}
+
+.appmenu-applications-box {
+  padding-right: $space-size / 2;
+}
+
+.appmenu-category-button,
+.appmenu-application-button,
+.appmenu-application-button-selected,
+.appmenu-category-button-selected {
+  padding: $space-size;
+  spacing: $space-size * 1.5;
+  border: none;
+  border-radius: $corner-radius;
+  color: $text-secondary;
+  background-color: transparent;
+}
+
+.appmenu-category-button:highlighted,
+.appmenu-application-button:highlighted,
+.appmenu-application-button-selected:highlighted,
+.appmenu-category-button-selected:highlighted {
+  font-weight: bold;
+}
+
+.appmenu-category-button:hover,
+.appmenu-application-button:hover,
+.appmenu-category-button-selected,
+.appmenu-application-button-selected {
+  color: $text;
+  background-color: rgba($text, 0.12);
+}
+
+.appmenu-category-button:active,
+.appmenu-application-button:active {
+  color: $text;
+  background-color: $track;
+}
+
+.appmenu-category-button-greyed {
+  color: $text-disabled;
+  font-style: italic;
+}
+
+.appmenu-category-button-greyed StIcon {
+  opacity: 0.5;
+}
+
+.appmenu-application-button-description {
+  color: $text-secondary;
+}
+
+.appmenu-context-menu {
+  margin: $space-size 0;
+  padding: $space-size 0;
+  spacing: $space-size;
+  border: none;
+  border-radius: $menu-radius;
+  background-gradient-direction: none;
+  box-shadow: none;
+  background-color: $fill;
+  color: $text;
+}
+
+.appmenu-context-menu .popup-menu-item {
+  margin: 0;
+  padding: $space-size;
+  spacing: $space-size * 1.5;
+  border-radius: $corner-radius;
+}
+
+.appmenu-context-menu .popup-menu-item:hover,
+.appmenu-context-menu .popup-menu-item:active {
+  border-image: none;
+  background-color: rgba($text, 0.12);
+  color: $text;
+}
