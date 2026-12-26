@@ -1617,6 +1617,139 @@ StScrollBar StButton#vhandle:active, StScrollBar StButton#hhandle:active {
   color: rgba(0, 0, 0, 0.87);
 }
 
+.appmenu-background .popup-menu-content {
+  padding: 0;
+}
+
+.appmenu-main-box {
+  spacing: 8px;
+}
+
+.appmenu-right-box {
+  spacing: 4px;
+  padding: 8px;
+}
+
+.appmenu-categories-applications-box {
+  spacing: 8px;
+}
+
+.appmenu-categories-applications-box:top {
+  padding-top: 4px;
+}
+
+.appmenu-applications-box {
+  padding-right: 4px;
+}
+
+.appmenu-search-box {
+  spacing: 8px;
+}
+
+.appmenu-sidebar {
+  padding: 8px 0;
+  color: rgba(0, 0, 0, 0.87);
+  background-color: rgba(0, 0, 0, 0.04);
+  border-radius: 5px 0 0 5px;
+  border-right-width: 1px;
+  border-color: rgba(0, 0, 0, 0.12);
+}
+
+.appmenu-system-box {
+  spacing: 8px;
+}
+
+.appmenu-category-button, .appmenu-category-button-selected, .appmenu-category-button-greyed, .appmenu-application-button, .appmenu-application-button-selected, .appmenu-sidebar-button {
+  padding: 4px;
+  spacing: 4px;
+  border-radius: 2px;
+}
+
+.appmenu-sidebar-button {
+  padding: 2px 4px;
+  margin: 0 8px;
+}
+
+.appmenu-sidebar-button:hover {
+  color: rgba(0, 0, 0, 0.87);
+  background-color: rgba(0, 0, 0, 0.12);
+}
+
+.appmenu-system-button {
+  padding: 5.6px;
+  color: rgba(0, 0, 0, 0.87);
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  border-radius: 9999px;
+  background-color: rgba(0, 0, 0, 0.04);
+}
+
+.appmenu-system-button-lock:hover, .appmenu-system-button-logout:hover {
+  background-color: rgba(0, 0, 0, 0.12);
+}
+
+.appmenu-system-button-shutdown {
+  color: white;
+  background-color: #D93025;
+}
+
+.appmenu-system-button-shutdown:hover {
+  background-color: #de483e;
+}
+
+.appmenu-application-button-label {
+  padding: 0;
+}
+
+.appmenu-application-button-description {
+  color: rgba(0, 0, 0, 0.6);
+}
+
+.appmenu-application-button:highlighted {
+  font-weight: bold;
+}
+
+.appmenu-application-button-selected {
+  color: rgba(0, 0, 0, 0.87);
+  background-color: rgba(0, 0, 0, 0.12);
+}
+
+.appmenu-application-button-selected:highlighted {
+  font-weight: bold;
+}
+
+.appmenu-category-button-label {
+  padding: 0;
+}
+
+.appmenu-category-button:hover {
+  color: rgba(0, 0, 0, 0.87);
+  background-color: rgba(0, 0, 0, 0.12);
+}
+
+.appmenu-category-button-selected {
+  color: rgba(0, 0, 0, 0.87);
+  background-color: rgba(0, 0, 0, 0.12);
+}
+
+.appmenu-category-button-greyed {
+  color: rgba(0, 0, 0, 0.38);
+  font-style: italic;
+}
+
+.appmenu-category-button-greyed StIcon {
+  opacity: 0.5;
+}
+
+.appmenu-search-entry-icon {
+  icon-size: 1em;
+  color: rgba(0, 0, 0, 0.87);
+}
+
+#appmenu-search-entry {
+  font-weight: normal;
+  caret-color: rgba(0, 0, 0, 0.87);
+}
+
 .info-osd {
   text-align: center;
   font-weight: bold;
