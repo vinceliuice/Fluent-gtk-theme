@@ -101,7 +101,7 @@ stage {
   background-color: transparent;
 }
 
-#menu-search-entry, .notification StEntry, .menu #notification StEntry, .popup-menu #notification StEntry, #notification StEntry {
+#appmenu-search-entry, #menu-search-entry, .notification StEntry, .menu #notification StEntry, .popup-menu #notification StEntry, #notification StEntry {
   padding: 3px 12px;
   min-height: 22px;
   caret-size: 1px;
@@ -114,19 +114,19 @@ stage {
   background-color: rgba(0, 0, 0, 0.04);
 }
 
-#menu-search-entry:focus, .notification StEntry:focus, .menu #notification StEntry:focus, .popup-menu #notification StEntry:focus, #notification StEntry:focus, #menu-search-entry:hover, .notification StEntry:hover, .menu #notification StEntry:hover, .popup-menu #notification StEntry:hover, #notification StEntry:hover {
+#appmenu-search-entry:focus, #menu-search-entry:focus, .notification StEntry:focus, .menu #notification StEntry:focus, .popup-menu #notification StEntry:focus, #notification StEntry:focus, #appmenu-search-entry:hover, #menu-search-entry:hover, .notification StEntry:hover, .menu #notification StEntry:hover, .popup-menu #notification StEntry:hover, #notification StEntry:hover {
   color: rgba(0, 0, 0, 0.87);
   background-color: rgba(0, 0, 0, 0.04);
   border: 2px solid #1A73E8;
 }
 
-#menu-search-entry:insensitive, .notification StEntry:insensitive, .menu #notification StEntry:insensitive, .popup-menu #notification StEntry:insensitive, #notification StEntry:insensitive {
+#appmenu-search-entry:insensitive, #menu-search-entry:insensitive, .notification StEntry:insensitive, .menu #notification StEntry:insensitive, .popup-menu #notification StEntry:insensitive, #notification StEntry:insensitive {
   border: 2px solid transparent;
   background-color: rgba(0, 0, 0, 0.04);
   color: rgba(0, 0, 0, 0.38);
 }
 
-#menu-search-entry StIcon.capslock-warning, .notification StEntry StIcon.capslock-warning, .menu #notification StEntry StIcon.capslock-warning, .popup-menu #notification StEntry StIcon.capslock-warning, #notification StEntry StIcon.capslock-warning {
+#appmenu-search-entry StIcon.capslock-warning, #menu-search-entry StIcon.capslock-warning, .notification StEntry StIcon.capslock-warning, .menu #notification StEntry StIcon.capslock-warning, .popup-menu #notification StEntry StIcon.capslock-warning, #notification StEntry StIcon.capslock-warning {
   icon-size: 16px;
   warning-color: #F4B400;
   padding: 0 6px;
@@ -2351,4 +2351,218 @@ StScrollBar StButton#vhandle:active, StScrollBar StButton#hhandle:active {
   border: 0px;
   background-color: rgba(0, 0, 0, 0);
   border-radius: 0px;
+}
+
+#appmenu-search-entry {
+  font-weight: normal;
+  caret-color: rgba(0, 0, 0, 0.87);
+}
+
+.appmenu-search-entry-icon {
+  icon-size: 1em;
+}
+
+.appmenu-background .popup-menu-content {
+  padding: 0;
+}
+
+.appmenu-main-box {
+  spacing: 0;
+}
+
+.appmenu-sidebar {
+  padding: 12px 0;
+  border: none;
+  border-right-width: 1px;
+  border-color: rgba(0, 0, 0, 0.12);
+  border-radius: 5px 0 0 5px;
+  background-color: #FAFAFA;
+}
+
+.appmenu-sidebar .appmenu-system-button {
+  padding: 9px;
+  border: 1px solid rgba(0, 0, 0, 0.12);
+  border-radius: 9999px;
+  color: rgba(0, 0, 0, 0.87);
+  background-color: rgba(0, 0, 0, 0.1);
+}
+
+.appmenu-sidebar .appmenu-system-button:hover,
+.appmenu-sidebar .appmenu-system-button-lock:hover,
+.appmenu-sidebar .appmenu-system-button-logout:hover {
+  background-color: rgba(0, 0, 0, 0.16);
+}
+
+.appmenu-sidebar .appmenu-system-button-shutdown,
+.appmenu-sidebar .appmenu-system-button-shutdown:hover {
+  background-color: #c01c28;
+  border-color: #c01c28;
+  color: white;
+}
+
+.appmenu-system-button {
+  padding: 9px;
+  border: 1px solid rgba(0, 0, 0, 0.12);
+  border-radius: 9999px;
+}
+
+.appmenu-system-button:hover,
+.appmenu-system-button-lock:hover,
+.appmenu-system-button-logout:hover {
+  background-color: rgba(0, 0, 0, 0.16);
+}
+
+.appmenu-system-button-shutdown,
+.appmenu-system-button-shutdown:hover {
+  background-color: #c01c28;
+  border-color: #c01c28;
+  color: white;
+}
+
+.appmenu-sidebar-user-box {
+  padding: 12px 12px 9px;
+}
+
+.appmenu-sidebar-user-box .user-icon.user-avatar {
+  border-radius: 9999px;
+  border: none;
+  background-color: rgba(0, 0, 0, 0.04);
+}
+
+.appmenu-sidebar-scrollbox {
+  padding: 6px 0;
+}
+
+.appmenu-places-box,
+.appmenu-favs-box {
+  spacing: 3px;
+}
+
+.appmenu-sidebar-button {
+  padding: 6px 9px;
+  margin: 0 9px;
+  spacing: 9px;
+  border: none;
+  border-radius: 2px;
+  color: rgba(0, 0, 0, 0.6);
+  background-color: transparent;
+}
+
+.appmenu-sidebar-button StIcon {
+  color: rgba(0, 0, 0, 0.87);
+  -st-icon-style: symbolic;
+}
+
+.appmenu-favs-box StIcon {
+  -st-icon-style: regular;
+}
+
+.appmenu-sidebar-button:hover {
+  color: rgba(0, 0, 0, 0.87);
+  background-color: rgba(0, 0, 0, 0.12);
+}
+
+.appmenu-sidebar-button:active {
+  color: rgba(0, 0, 0, 0.87);
+  background-color: rgba(0, 0, 0, 0.26);
+}
+
+.appmenu-sidebar-button-selected {
+  color: rgba(0, 0, 0, 0.87);
+  background-color: rgba(0, 0, 0, 0.12);
+  border-radius: 2px;
+}
+
+.appmenu-system-box {
+  padding: 9px 12px 0;
+  spacing: 12px;
+}
+
+.appmenu-right-box {
+  padding: 12px;
+  spacing: 6px;
+}
+
+.appmenu-search-box {
+  spacing: 6px;
+}
+
+.appmenu-categories-applications-box {
+  spacing: 12px;
+}
+
+.appmenu-applications-box {
+  padding-right: 3px;
+}
+
+.appmenu-category-button,
+.appmenu-application-button,
+.appmenu-application-button-selected,
+.appmenu-category-button-selected {
+  padding: 6px;
+  spacing: 9px;
+  border: none;
+  border-radius: 2px;
+  color: rgba(0, 0, 0, 0.6);
+  background-color: transparent;
+}
+
+.appmenu-category-button:highlighted,
+.appmenu-application-button:highlighted,
+.appmenu-application-button-selected:highlighted,
+.appmenu-category-button-selected:highlighted {
+  font-weight: bold;
+}
+
+.appmenu-category-button:hover,
+.appmenu-application-button:hover,
+.appmenu-category-button-selected,
+.appmenu-application-button-selected {
+  color: rgba(0, 0, 0, 0.87);
+  background-color: rgba(0, 0, 0, 0.12);
+}
+
+.appmenu-category-button:active,
+.appmenu-application-button:active {
+  color: rgba(0, 0, 0, 0.87);
+  background-color: rgba(0, 0, 0, 0.26);
+}
+
+.appmenu-category-button-greyed {
+  color: rgba(0, 0, 0, 0.38);
+  font-style: italic;
+}
+
+.appmenu-category-button-greyed StIcon {
+  opacity: 0.5;
+}
+
+.appmenu-application-button-description {
+  color: rgba(0, 0, 0, 0.6);
+}
+
+.appmenu-context-menu {
+  margin: 6px 0;
+  padding: 6px 0;
+  spacing: 6px;
+  border: none;
+  border-radius: 5px;
+  background-gradient-direction: none;
+  box-shadow: none;
+  background-color: rgba(0, 0, 0, 0.04);
+  color: rgba(0, 0, 0, 0.87);
+}
+
+.appmenu-context-menu .popup-menu-item {
+  margin: 0;
+  padding: 6px;
+  spacing: 9px;
+  border-radius: 2px;
+}
+
+.appmenu-context-menu .popup-menu-item:hover,
+.appmenu-context-menu .popup-menu-item:active {
+  border-image: none;
+  background-color: rgba(0, 0, 0, 0.12);
+  color: rgba(0, 0, 0, 0.87);
 }
