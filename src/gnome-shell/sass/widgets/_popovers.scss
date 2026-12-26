@@ -144,7 +144,7 @@
   border: none;
   padding: 0 0;
   margin: 0 0;
-  height: $container_padding - 2px;
+  min-height: $container_padding - 2px;
 
   .popup-separator-menu-item-separator {
     //-margin-horizontal: 24px;
